@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UATM GASA Formation – Le Générateur d'Avenir</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ════════════════ NAVBAR ════════════════ -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#accueil" class="nav-logo">
+          <img src="image.webp" alt="logo" style="height: 40px; width: auto" />
+          <div class="logo-text">
+            <span class="logo-main">GASA Formation</span>
+            <span class="logo-sub"
+              >Université Privée du Bénin · Depuis 1992</span
+            >
+          </div>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#accueil" class="nav-link">Accueil</a></li>
+          <li><a href="#facultes" class="nav-link">Facultés</a></li>
+          <li><a href="#admissions" class="nav-link">Admissions</a></li>
+          <li><a href="#recherche" class="nav-link">Recherche</a></li>
+          <li><a href="#hebergement" class="nav-link">Hébergement</a></li>
+          <li><a href="#actualites" class="nav-link">Actualités</a></li>
+          <li><a href="#contact" class="btn-nav-cta">Nous contacter</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ════════════════ HERO ════════════════ -->
+    <section id="accueil" class="hero">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge fade-up">
+          — Depuis 1992 · Première Université Privée du Bénin —
+        </div>
+        <h1 class="hero-title fade-up">
+          <em>Le Générateur</em><br />
+          <span class="gold">d'Avenir</span>
+        </h1>
+        <p class="hero-desc fade-up">
+          L'Université Africaine de Technologie et de Management forme les
+          ingénieurs, juristes, agronomes et managers qui bâtissent l'Afrique de
+          demain.
+        </p>
+        <div class="hero-actions fade-up">
+          <a href="#admissions" class="btn btn-gold"
+            ><i class="fas fa-graduation-cap"></i> S'inscrire maintenant</a
+          >
+          <a href="#facultes" class="btn btn-ghost"
+            ><i class="fas fa-book-open"></i> Nos filières</a
+          >
+        </div>
+        <div class="hero-stats fade-up">
+          <div class="stat-item">
+            <span class="stat-num" data-target="2000">0</span
+            ><span class="stat-suf">+</span>
+            <span class="stat-label">Étudiants</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="23">0</span>
+            <span class="stat-label">Filières agréées</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="30">0</span
+            ><span class="stat-suf">ans</span>
+            <span class="stat-label">d'Expérience</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="14">0</span
+            ><span class="stat-suf">+</span>
+            <span class="stat-label">Nationalités</span>
+          </div>
+        </div>
+      </div>
+      <a href="#facultes" class="scroll-down"
+        ><i class="fas fa-chevron-down"></i
+      ></a>
+    </section>
+
+    <!-- ════════════════ ABOUT STRIP ════════════════ -->
+    <div class="about-strip">
+      <div class="strip-inner">
+        <img
+          src="https://legrandfrere.africa/wp-content/uploads/312337367_551289043663286_1644867857425829210_n.jpg"
+          alt="UATM Logo"
+          class="strip-logo"
+        />
+        <div class="strip-text">
+          <h2>Université Africaine de Technologie et de Management</h2>
+          <p>
+            Fondée par le <strong>Dr Théophane AYI</strong>, l'UATM est agréée
+            par Arrêté Ministériel depuis le 1er Février 2006. Notre mission :
+            offrir le meilleur de l'enseignement supérieur africain à prix
+            compétitif et accélérer le développement du continent par la
+            recherche &amp; développement.
+          </p>
+        </div>
+        <div class="strip-awards">
+          <div class="award">
+            <i class="fas fa-trophy"></i><span>1er CEDEAO<br />HUAWEI ICT</span>
+          </div>
+          <div class="award">
+            <i class="fas fa-medal"></i><span>GAB School<br />Award 2015</span>
+          </div>
+          <div class="award">
+            <i class="fas fa-star"></i><span>1er Examens<br />Nationaux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════ FACULTÉS ════════════════ -->
+    <section id="facultes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Nos Facultés</span>
+          <h2 class="section-title">
+            Quatre Pôles <span class="gold">d'Excellence</span>
+          </h2>
+          <p class="section-sub">
+            23 filières agréées réparties dans des UFR couvrant tous les grands
+            domaines du savoir
+          </p>
+        </div>
+
+        <div class="faculties-grid">
+          <div class="faculty-card reveal">
+            <div class="faculty-img">
+              <img
+                src="télécharger.webp"
+                alt="Sciences et Techniques"
+                onerror="
+                  this.src =
+                    'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80'
+                "
+              />
+              <div class="faculty-overlay">
+                <span class="faculty-icon"
+                  ><i class="fas fa-microchip"></i
+                ></span>
+              </div>
+            </div>
+            <div class="faculty-body">
+              <h3>UFR Sciences &amp; Techniques</h3>
+              <p>
+                Formation d'ingénieurs et techniciens dans les domaines de
+                pointe de la technologie.
+              </p>
+              <ul class="filieres-list">
+                <li>
+                  <i class="fas fa-circle"></i> Systèmes Informatiques &amp;
+                  Logiciels (SIL)
+                </li>
+                <li>
+                  <i class="fas fa-circle"></i> Réseaux Informatiques &amp;
+                  Télécoms (RIT)
+                </li>
+                <li>
+                  <i class="fas fa-circle"></i> Systèmes Industriels &amp;
+                  Électronique
+                </li>
+                <li>
+                  <i class="fas fa-circle"></i> Biotechnologie · Énergie
+                  Renouvelable
+                </li>
+              </ul>
+              <div class="faculty-degrees">
+                <span class="badge">Licence</span
+                ><span class="badge">Master</span
+                ><span class="badge">Ingénieur</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faculty-card reveal">
+            <div class="faculty-img">
+              <img src="OIP.webp" alt="Sciences Agronomiques" />
+              <div class="faculty-overlay">
+                <span class="faculty-icon"><i class="fas fa-leaf"></i></span>
+              </div>
+            </div>
+            <div class="faculty-body">
+              <h3>UFR Sciences Agronomiques</h3>
+              <p>
+                Ferme d'application de <strong>250 hectares</strong> pour former
+                les agronomes de demain.
+              </p>
+              <ul class="filieres-list">
+                <li><i class="fas fa-circle"></i> Production Végétale</li>
+                <li>
+                  <i class="fas fa-circle"></i> Production Animale &amp; Élevage
+                </li>
+                <li><i class="fas fa-circle"></i> Agroalimentaire</li>
+                <li>
+                  <i class="fas fa-circle"></i> Agrobusiness &amp; Développement
+                  Rural
+                </li>
+              </ul>
+              <div class="faculty-degrees">
+                <span class="badge">Licence</span
+                ><span class="badge">Master</span
+                ><span class="badge">Ingénieur</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faculty-card reveal">
+            <div class="faculty-img">
+              <img src="OIP (1).webp" alt="Sciences Économiques" />
+              <div class="faculty-overlay">
+                <span class="faculty-icon"
+                  ><i class="fas fa-chart-line"></i
+                ></span>
+              </div>
+            </div>
+            <div class="faculty-body">
+              <h3>UFR Sciences Écon. &amp; Gestion</h3>
+              <p>
+                Former les managers, comptables, banquiers et entrepreneurs du
+                continent.
+              </p>
+              <ul class="filieres-list">
+                <li>
+                  <i class="fas fa-circle"></i> Banque, Finance &amp; Assurance
+                </li>
+                <li>
+                  <i class="fas fa-circle"></i> Comptabilité &amp; Gestion
+                </li>
+                <li><i class="fas fa-circle"></i> Marketing &amp; Commerce</li>
+                <li>
+                  <i class="fas fa-circle"></i> Administration des Entreprises
+                </li>
+              </ul>
+              <div class="faculty-degrees">
+                <span class="badge">Licence</span
+                ><span class="badge">Master</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faculty-card reveal">
+            <div class="faculty-img">
+              <img src="OIP (2).webp" alt="Sciences Juridiques" />
+              <div class="faculty-overlay">
+                <span class="faculty-icon"
+                  ><i class="fas fa-balance-scale"></i
+                ></span>
+              </div>
+            </div>
+            <div class="faculty-body">
+              <h3>UFR Sciences Juridiques &amp; Politiques</h3>
+              <p>
+                Former les juristes, diplomates et experts en relations
+                internationales.
+              </p>
+              <ul class="filieres-list">
+                <li><i class="fas fa-circle"></i> Droit des Affaires</li>
+                <li>
+                  <i class="fas fa-circle"></i> Droit du Commerce Électronique
+                </li>
+                <li><i class="fas fa-circle"></i> Relations Internationales</li>
+                <li><i class="fas fa-circle"></i> Communication</li>
+              </ul>
+              <div class="faculty-degrees">
+                <span class="badge">Licence</span
+                ><span class="badge">Master</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="faculty-card faculty-card--wide reveal">
+            <div class="faculty-img">
+              <img
+                src="https://edukiya.com/wp-content/uploads/2020/11/UATM-Universite-Africaine-de-technologie-et-de-management-Formation-au-benin-24.jpg"
+                alt="IPST BTS"
+                onerror="
+                  this.src =
+                    'https://images.unsplash.com/photo-1509062522246-3755977927d7?w=900&q=80'
+                "
+              />
+              <div class="faculty-overlay">
+                <span class="faculty-icon"><i class="fas fa-tools"></i></span>
+              </div>
+            </div>
+            <div class="faculty-body">
+              <h3>
+                IPST — Institut Professionnel des Sciences &amp; Technologies
+                <em>(ex-GASA SUPELEC)</em>
+              </h3>
+              <p>
+                Prépare aux examens de <strong>BTS (BAC+2)</strong> avec une
+                pédagogie orientée sur la pratique immédiate. Salle de TP
+                réseaux · Atelier soudure fibre optique · 50+ PC · Internet
+                24h/24.
+              </p>
+              <ul class="filieres-list filieres-list--inline">
+                <li><i class="fas fa-circle"></i> Électronique</li>
+                <li><i class="fas fa-circle"></i> Informatique de Gestion</li>
+                <li><i class="fas fa-circle"></i> Automatisme Industriel</li>
+                <li><i class="fas fa-circle"></i> Télécommunications</li>
+              </ul>
+              <div class="faculty-degrees">
+                <span class="badge badge--gold">BTS (BAC+2)</span>
+                <span class="badge">Certificat HUAWEI</span>
+                <span class="badge">Certificat UATM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ ADMISSIONS ════════════════ -->
+    <section id="admissions" class="section section--dark">
+      <div class="adm-bg"></div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Rejoignez-nous</span>
+          <h2 class="section-title">
+            Comment <span class="gold">s'inscrire</span> ?
+          </h2>
+          <p class="section-sub">
+            Un processus simple, transparent et accessible à tous les bacheliers
+            africains
+          </p>
+        </div>
+
+        <div class="adm-layout">
+          <div class="adm-steps">
+            <div class="step reveal">
+              <div class="step-num">01</div>
+              <div class="step-content">
+                <h4>Conditions d'accès</h4>
+                <p>
+                  Être titulaire d'un <strong>Baccalauréat</strong> (toutes
+                  séries : A, B, C, D, F…). Les étudiants en transfert (BAC+2 ou
+                  +3) sont admis en année supérieure selon la spécialité.
+                </p>
+              </div>
+            </div>
+            <div class="step reveal">
+              <div class="step-num">02</div>
+              <div class="step-content">
+                <h4>Constitution du dossier</h4>
+                <p>
+                  Relevé de notes + Diplôme du Baccalauréat · Pièce d'identité ·
+                  Photo d'identité · Certificat de résidence.
+                </p>
+              </div>
+            </div>
+            <div class="step reveal">
+              <div class="step-num">03</div>
+              <div class="step-content">
+                <h4>Test d'entrée &amp; entretien</h4>
+                <p>
+                  Admission sélective basée sur le dossier scolaire et un test
+                  d'entrée. Taux de sélection : <strong>50–60 %</strong> selon
+                  la filière.
+                </p>
+              </div>
+            </div>
+            <div class="step reveal">
+              <div class="step-num">04</div>
+              <div class="step-content">
+                <h4>Inscription définitive</h4>
+                <p>
+                  Paiement des frais de scolarité (paiement échelonné possible).
+                  Remise de la carte d'étudiant et intégration dans la
+                  promotion.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="adm-aside reveal">
+            <div class="adm-card">
+              <div class="adm-card-icon"><i class="fas fa-award"></i></div>
+              <h3>Bourses d'Excellence</h3>
+              <p>Les meilleures performances sont récompensées :</p>
+              <div class="bourse-items">
+                <div class="bourse-item">
+                  <span class="bourse-pct">25%</span>
+                  <span>Bons résultats nationaux</span>
+                </div>
+                <div class="bourse-item">
+                  <span class="bourse-pct">50%</span>
+                  <span>Conditions sociales</span>
+                </div>
+                <div class="bourse-item bourse-item--gold">
+                  <span class="bourse-pct">100%</span>
+                  <span>Top 3 nationaux de la filière</span>
+                </div>
+              </div>
+            </div>
+            <div class="adm-card adm-card--contact">
+              <h4><i class="fas fa-headset"></i> Admissions</h4>
+              <a href="tel:+22965787721" class="contact-line"
+                ><i class="fab fa-whatsapp"></i> +229 65 78 77 21</a
+              >
+              <a href="mailto:info@uatm-gasa.com" class="contact-line"
+                ><i class="fas fa-envelope"></i> info@uatm-gasa.com</a
+              >
+              <a href="#contact" class="btn btn-gold btn-full"
+                >Pré-inscription en ligne</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="campuses reveal">
+          <h3 class="campuses-title">
+            <i class="fas fa-map-marker-alt"></i> Nos 5 Campus
+          </h3>
+          <div class="campus-cards">
+            <div class="campus-card">
+              <i class="fas fa-university"></i><strong>Gbégamey</strong
+              ><span
+                >Siège — 2ème rue à gauche après le CEG Gbégamey, Cotonou</span
+              >
+            </div>
+            <div class="campus-card">
+              <i class="fas fa-university"></i><strong>Calavi</strong
+              ><span
+                >Face à la Mairie, Bât. Continental Bank, Abomey-Calavi</span
+              >
+            </div>
+            <div class="campus-card">
+              <i class="fas fa-university"></i><strong>Akpakpa</strong
+              ><span>Descente du nouveau pont, PK6 route Porto-Novo</span>
+            </div>
+            <div class="campus-card">
+              <i class="fas fa-university"></i><strong>Agla</strong
+              ><span>Von Commissariat Kouhounnou, Agla, Cotonou</span>
+            </div>
+            <div class="campus-card">
+              <i class="fas fa-university"></i><strong>Porto-Novo</strong
+              ><span>Dangbéklounon, rue vers Gbèdjromédé</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ RECHERCHE ════════════════ -->
+    <section id="recherche" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Innovation &amp; Savoir</span>
+          <h2 class="section-title">
+            La <span class="gold">Recherche</span> à l'UATM
+          </h2>
+          <p class="section-sub">
+            Contribuer au développement du continent par la publication et
+            l'innovation technologique
+          </p>
+        </div>
+
+        <div class="research-layout">
+          <div class="research-img reveal">
+            <img src="OIP (3).webp" alt="Laboratoire UATM" />
+            <div class="research-badge">
+              <i class="fas fa-flask"></i><span>Technopôle du Bénin</span>
+            </div>
+          </div>
+
+          <div class="research-content">
+            <div class="research-item reveal">
+              <div class="ri-icon"><i class="fas fa-book-reader"></i></div>
+              <div>
+                <h4>Publications Scientifiques</h4>
+                <p>
+                  Objectif de publication d'au moins
+                  <strong>10 articles scientifiques par an</strong>, en
+                  collaboration avec des professeurs locaux et des
+                  enseignants-chercheurs internationaux.
+                </p>
+              </div>
+            </div>
+            <div class="research-item reveal">
+              <div class="ri-icon"><i class="fas fa-robot"></i></div>
+              <div>
+                <h4>IA, Robotique &amp; Big Data</h4>
+                <p>
+                  Modules avancés sur
+                  <strong
+                    >l'intelligence artificielle, la robotique, le big
+                    data</strong
+                  >
+                  et la monétique intégrés dans les cursus dès la licence.
+                </p>
+              </div>
+            </div>
+            <div class="research-item reveal">
+              <div class="ri-icon"><i class="fas fa-network-wired"></i></div>
+              <div>
+                <h4>Partenariat HUAWEI</h4>
+                <p>
+                  <strong>1er de la CEDEAO</strong> à la HUAWEI ICT Competition
+                  (Track Network). Certifications HUAWEI dès la 1ère année pour
+                  tous les étudiants.
+                </p>
+              </div>
+            </div>
+            <div class="research-item reveal">
+              <div class="ri-icon"><i class="fas fa-solar-panel"></i></div>
+              <div>
+                <h4>Énergies Renouvelables</h4>
+                <p>
+                  Recherches actives sur
+                  <strong>l'énergie solaire, la domotique</strong> et les
+                  systèmes électriques innovants adaptés au contexte de
+                  l'Afrique de l'Ouest.
+                </p>
+              </div>
+            </div>
+            <div class="research-item reveal">
+              <div class="ri-icon"><i class="fas fa-globe-africa"></i></div>
+              <div>
+                <h4>Partenariats Internationaux</h4>
+                <p>
+                  Accords avec des institutions mondiales permettant
+                  <strong>doubles diplômes</strong> et programmes d'échange, et
+                  accès à des enseignants de rang international.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="equip-section reveal">
+          <h3 class="equip-title">Équipements &amp; Infrastructures</h3>
+          <div class="equip-grid">
+            <div class="equip-card">
+              <i class="fas fa-desktop"></i
+              ><span>+50 PC connectés 24h/24 sur chaque campus</span>
+            </div>
+            <div class="equip-card">
+              <i class="fas fa-wifi"></i
+              ><span>Internet haut débit en libre accès</span>
+            </div>
+            <div class="equip-card">
+              <i class="fas fa-vial"></i
+              ><span>Labos électronique, électrotechnique &amp; réseau</span>
+            </div>
+            <div class="equip-card">
+              <i class="fas fa-tractor"></i
+              ><span>Ferme d'application de 250 hectares</span>
+            </div>
+            <div class="equip-card">
+              <i class="fas fa-book"></i><span>Bibliothèque universitaire</span>
+            </div>
+            <div class="equip-card">
+              <i class="fas fa-project-diagram"></i
+              ><span>Atelier soudure fibre optique</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ HÉBERGEMENT ════════════════ -->
+    <section id="hebergement" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Vie sur le Campus</span>
+          <h2 class="section-title">
+            Hébergement &amp; <span class="gold">Vie Étudiante</span>
+          </h2>
+          <p class="section-sub">
+            Un cadre de vie épanouissant pour réussir vos études et vous
+            développer personnellement
+          </p>
+        </div>
+
+        <div class="life-grid">
+          <div class="life-main reveal">
+            <img src="OIP (4).webp" alt="Résidence étudiante UATM" />
+            <div class="life-main-text">
+              <h3>Hébergement à proximité des campus</h3>
+              <p>
+                L'UATM met à disposition des étudiants des solutions
+                d'hébergement conçues pour assurer confort, sécurité et un
+                environnement propice aux études. Réseau alumni actif sur les 5
+                continents pour faciliter l'insertion professionnelle.
+              </p>
+              <a href="#contact" class="btn btn-gold"
+                >Renseignements hébergement</a
+              >
+            </div>
+          </div>
+
+          <div class="life-clubs">
+            <h3 class="clubs-title">
+              <i class="fas fa-users"></i> Clubs &amp; Activités Étudiantes
+            </h3>
+            <div class="clubs-grid">
+              <div class="club-item">
+                <i class="fas fa-basketball-ball"></i><span>Basketball</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-futbol"></i><span>Football</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-music"></i><span>Musique</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-running"></i><span>Athlétisme</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-bolt"></i><span>Électronique</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-theater-masks"></i><span>Danse</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-newspaper"></i><span>Journalisme</span>
+              </div>
+              <div class="club-item">
+                <i class="fas fa-laptop-code"></i><span>Informatique</span>
+              </div>
+            </div>
+            <div class="services-list">
+              <h4>
+                <i class="fas fa-concierge-bell"></i> Services disponibles
+              </h4>
+              <ul>
+                <li>
+                  <i class="fas fa-check-circle"></i> Bibliothèque universitaire
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Installations sportives
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Cours en ligne &amp;
+                  e-learning
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Programmes d'échange
+                  international
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Services administratifs en
+                  ligne
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Réseau alumni sur 5
+                  continents
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs-section reveal">
+          <h3>Certifications Professionnelles dès la 1ère Année</h3>
+          <div class="certs-grid">
+            <div class="cert-card">
+              <div class="cert-logo"><i class="fas fa-network-wired"></i></div>
+              <h4>Certificat HUAWEI</h4>
+              <p>Réseaux, Cloud &amp; ICT — reconnaissance internationale</p>
+            </div>
+            <div class="cert-card">
+              <div class="cert-logo"><i class="fas fa-video"></i></div>
+              <h4>Vidéosurveillance</h4>
+              <p>Installation &amp; gestion de systèmes de sécurité</p>
+            </div>
+            <div class="cert-card">
+              <div class="cert-logo"><i class="fas fa-bullhorn"></i></div>
+              <h4>Marketing Digital</h4>
+              <p>Web marketing, SEO &amp; réseaux sociaux</p>
+            </div>
+            <div class="cert-card">
+              <div class="cert-logo"><i class="fas fa-industry"></i></div>
+              <h4>Automatisme</h4>
+              <p>Programmation automates &amp; systèmes embarqués</p>
+            </div>
+            <div class="cert-card">
+              <div class="cert-logo"><i class="fas fa-globe"></i></div>
+              <h4>Webmaster</h4>
+              <p>Conception et administration de sites web</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ ACTUALITÉS ════════════════ -->
+    <section id="actualites" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Nouvelles &amp; Événements</span>
+          <h2 class="section-title">
+            Actualités <span class="gold">UATM</span>
+          </h2>
+          <p class="section-sub">
+            Restez informé des derniers événements et réalisations de notre
+            université
+          </p>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card news-card--featured reveal">
+            <div class="news-img">
+              <img src="OIP (5).webp" alt="Séminaire 2025" />
+              <span class="news-cat">Événement</span>
+              <span class="news-date"
+                ><i class="fas fa-calendar"></i> 30 Juillet 2025</span
+              >
+            </div>
+            <div class="news-body">
+              <h3>Séminaire national sur l'enseignement par études de cas</h3>
+              <p>
+                L'UATM GASA Formation a accueilli à son siège de Gbégamey un
+                séminaire de formation réunissant des enseignants des
+                universités publiques et privées du Bénin, autour de la méthode
+                pédagogique par études de cas — une innovation alignée sur le
+                PAG.
+              </p>
+              <a href="https://uatm-gasa.com" target="_blank" class="news-link"
+                >Lire plus <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-img">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&q=80"
+                alt="Nouvelles filières"
+              />
+              <span class="news-cat">Formation</span>
+              <span class="news-date"
+                ><i class="fas fa-calendar"></i> Juillet 2025</span
+              >
+            </div>
+            <div class="news-body">
+              <h3>Nouvelles filières dès la rentrée 2025-2026</h3>
+              <p>
+                L'UATM annonce l'ouverture de nouvelles filières pour la rentrée
+                prochaine, élargissant son offre dans les sciences et
+                technologies.
+              </p>
+              <a href="https://uatm-gasa.com" target="_blank" class="news-link"
+                >Lire plus <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-img">
+              <img
+                src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=600&q=80"
+                alt="Visite ministérielle"
+              />
+              <span class="news-cat">Institutionnel</span>
+              <span class="news-date"
+                ><i class="fas fa-calendar"></i> 8 Juin 2023</span
+              >
+            </div>
+            <div class="news-body">
+              <h3>La ministre Eléonore Yayi Ladékan en visite à l'UATM</h3>
+              <p>
+                La ministre de l'Enseignement Supérieur a visité les locaux et
+                salué le dispositif innovant de l'UATM, aligné sur le programme
+                d'actions du gouvernement.
+              </p>
+              <a
+                href="https://uatm-gasa.com/visite-du-mesrs-dans-les-etablissements-prives-du-superieur-eleonore-yayi-ladekan-seduite-du-dispositif-de-formation-a-uatm-gasa-formation/"
+                target="_blank"
+                class="news-link"
+                >Lire plus <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-img">
+              <img src="OIP (6).webp" alt="HUAWEI ICT" />
+              <span class="news-cat">Récompense</span>
+              <span class="news-date"
+                ><i class="fas fa-calendar"></i> Compétition CEDEAO</span
+              >
+            </div>
+            <div class="news-body">
+              <h3>1 er de la CEDEAO à HUAWEI ICT Competition</h3>
+              <p>
+                Badarou Youssouf, étudiant Master RIT, remporte la 1ère place de
+                la CEDEAO au concours HUAWEI ICT Competition Track Network — une
+                fierté nationale.
+              </p>
+              <a href="https://uatm-gasa.com" target="_blank" class="news-link"
+                >Lire plus <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ CONTACT ════════════════ -->
+    <section id="contact" class="section section--dark contact-section">
+      <div class="contact-bg"></div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Contactez-nous</span>
+          <h2 class="section-title">
+            Prenez <span class="gold">Contact</span>
+          </h2>
+          <p class="section-sub">
+            Notre équipe vous répond dans les 24h ouvrables
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Siège Principal</h4>
+                <p>
+                  2ème rue à gauche après le CEG Gbégamey<br />04 BP 1361
+                  Cotonou, Bénin
+                </p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Téléphone</h4>
+                <p>(+229) 21 30 86 87<br />(+229) 95 42 98 13</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>(+229) 65 78 77 21</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <p>info@uatm-gasa.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-globe"></i></div>
+              <div>
+                <h4>Site Web</h4>
+                <p>
+                  <a href="https://uatm-gasa.com" target="_blank"
+                    >www.uatm-gasa.com</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/uatmgasa"
+                target="_blank"
+                class="social-btn"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="https://www.instagram.com/uatm.gasa/" class="social-btn"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/school/uatm-gasa-formation/?originalSubdomain=bj"
+                class="social-btn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/@UATMGasaFormation"
+                class="social-btn"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Formulaire — soumis via contact.php -->
+          <form
+            class="contact-form reveal"
+            id="contactForm"
+            action="contact.php"
+            method="POST"
+          >
+            <h3>Formulaire de pré-inscription / contact</h3>
+            <div id="formAlert" class="form-alert" style="display: none"></div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Nom *</label>
+                <input
+                  type="text"
+                  id="nom"
+                  name="nom"
+                  placeholder="Votre nom"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="prenom">Prénom *</label>
+                <input
+                  type="text"
+                  id="prenom"
+                  name="prenom"
+                  placeholder="Votre prénom"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="votre@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="telephone">Téléphone / WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="telephone"
+                  name="telephone"
+                  placeholder="+229 XX XX XX XX"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="filiere">Filière souhaitée</label>
+                <select id="filiere" name="filiere">
+                  <option value="">-- Choisir une filière --</option>
+                  <optgroup label="Sciences &amp; Techniques">
+                    <option>
+                      Systèmes Informatiques &amp; Logiciels (SIL)
+                    </option>
+                    <option>Réseaux Informatiques &amp; Télécoms (RIT)</option>
+                    <option>Systèmes Industriels &amp; Électronique</option>
+                    <option>Biotechnologie · Énergie Renouvelable</option>
+                  </optgroup>
+                  <optgroup label="Sciences Agronomiques">
+                    <option>Production Végétale</option>
+                    <option>Agroalimentaire · Agrobusiness</option>
+                  </optgroup>
+                  <optgroup label="Sciences Économiques &amp; Gestion">
+                    <option>Banque, Finance &amp; Assurance</option>
+                    <option>Comptabilité &amp; Gestion</option>
+                    <option>Marketing &amp; Commerce</option>
+                  </optgroup>
+                  <optgroup label="Sciences Juridiques">
+                    <option>Droit des Affaires</option>
+                    <option>Relations Internationales</option>
+                  </optgroup>
+                  <optgroup label="BTS — IPST">
+                    <option>BTS Électronique</option>
+                    <option>BTS Informatique de Gestion</option>
+                    <option>BTS Télécommunications</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="niveau">Niveau actuel</label>
+                <select id="niveau" name="niveau">
+                  <option value="">-- Sélectionner --</option>
+                  <option>Terminale (futur bachelier)</option>
+                  <option>Baccalauréat obtenu</option>
+                  <option>BAC+2 (transfert)</option>
+                  <option>BAC+3 (transfert)</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Questions</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Décrivez votre demande, posez vos questions…"
+              ></textarea>
+            </div>
+            <div class="form-group form-check">
+              <input type="checkbox" id="consent" name="consent" required />
+              <label for="consent"
+                >J'accepte que mes informations soient utilisées pour traiter ma
+                demande.</label
+              >
+            </div>
+            <button type="submit" class="btn btn-gold btn-full" id="submitBtn">
+              <span class="btn-text"
+                ><i class="fas fa-paper-plane"></i> Envoyer la demande</span
+              >
+              <span class="btn-loading" style="display: none"
+                ><i class="fas fa-spinner fa-spin"></i> Envoi…</span
+              >
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ FOOTER ════════════════ -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img
+              src="image.webp"
+              alt="logo"
+              style="height: 40px; width: auto"
+            />
+            <div>
+              <span class="logo-main">GASA Formation</span>
+              <span class="logo-sub">Université Privée du Bénin</span>
+            </div>
+          </div>
+          <p>
+            Formant les talents d'Afrique depuis 1992. Première université
+            privée du Bénin, agréée le 1er Février 2006.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#facultes">Facultés</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#recherche">Recherche</a></li>
+            <li><a href="#hebergement">Hébergement</a></li>
+            <li><a href="#actualites">Actualités</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Filières phares</h5>
+          <ul>
+            <li><a href="#facultes">SIL – Systèmes Informatiques</a></li>
+            <li><a href="#facultes">RIT – Réseaux Télécoms</a></li>
+            <li><a href="#facultes">Génie Électrique</a></li>
+            <li><a href="#facultes">Agronomie</a></li>
+            <li><a href="#facultes">Droit des Affaires</a></li>
+            <li><a href="#facultes">BTS (IPST)</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Contact</h5>
+          <p><i class="fas fa-map-marker-alt"></i> Gbégamey, Cotonou, Bénin</p>
+          <p><i class="fas fa-phone"></i> (+229) 21 30 86 87</p>
+          <p><i class="fab fa-whatsapp"></i> (+229) 65 78 77 21</p>
+          <p><i class="fas fa-envelope"></i> info@uatm-gasa.com</p>
+          <p>
+            <i class="fas fa-globe"></i>
+            <a href="https://uatm-gasa.com" target="_blank">uatm-gasa.com</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 UATM GASA Formation — Tous droits réservés</p>
+        <p>
+          Conçu avec <i class="fas fa-heart" style="color: #c9a853"></i> pour
+          l'excellence africaine
+        </p>
+      </div>
+    </footer>
+
+    <button id="backTop" class="back-top" aria-label="Retour en haut">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
